@@ -248,7 +248,7 @@ export function renderHeader(active) {
   const other = getLang() === "te" ? "EN" : "తె";
   h.innerHTML = `
     <div class="bar">
-      <a class="logo" href="index.html"><span class="logo-mark">R</span><span>${site.name}</span></a>
+      <a class="logo" href="index.html"><span class="logo-mark">B</span><span>${site.name}</span></a>
       <nav>
         <a href="my.html" class="${active === "my" ? "on" : ""}" data-i18n="my"></a>
         <button class="lang" id="langBtn" aria-label="Language">${other}</button>
@@ -305,13 +305,13 @@ window.addEventListener("beforeinstallprompt", (e) => {
   let off = false; try { off = Number(localStorage.getItem("rk_install_off") || 0) > Date.now(); } catch {}
   if (!off && !isApp()) showInstallBar();
 });
-window.addEventListener("appinstalled", () => { installEvt = null; document.getElementById("installBar")?.remove(); toast(getLang() === "te" ? "✓ RideKart యాప్ ఇన్‌స్టాల్ అయింది" : "✓ RideKart app installed"); });
+window.addEventListener("appinstalled", () => { installEvt = null; document.getElementById("installBar")?.remove(); toast(getLang() === "te" ? "✓ BandiKart యాప్ ఇన్‌స్టాల్ అయింది" : "✓ BandiKart app installed"); });
 function showInstallBar() {
   if (document.getElementById("installBar")) return;
   const te = getLang() === "te";
   const bar = document.createElement("div");
   bar.id = "installBar"; bar.className = "install-bar";
-  bar.innerHTML = `<img src="icon-192.png" alt=""><div><b>${te ? "RideKart యాప్" : "RideKart app"}</b><small>${te ? "హోమ్ స్క్రీన్‌పై పెట్టుకోండి — ఒక్క టచ్‌తో తెరవండి" : "Add to home screen — open in one tap"}</small></div>
+  bar.innerHTML = `<img src="icon-192.png" alt=""><div><b>${te ? "BandiKart యాప్" : "BandiKart app"}</b><small>${te ? "హోమ్ స్క్రీన్‌పై పెట్టుకోండి — ఒక్క టచ్‌తో తెరవండి" : "Add to home screen — open in one tap"}</small></div>
     <button class="btn btn-sell btn-sm" id="installGo">📲 ${te ? "ఇన్‌స్టాల్" : "Install"}</button><button class="install-x" id="installX" aria-label="Close">✕</button>`;
   document.body.appendChild(bar);
   bar.querySelector("#installGo").onclick = async () => {

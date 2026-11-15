@@ -1,6 +1,6 @@
-// RideKart యాప్ సర్వీస్ వర్కర్: ఇంటర్నెట్ ఉంటే ఎప్పుడూ తాజా వెర్షన్ (network-first),
+// BandiKart యాప్ సర్వీస్ వర్కర్: ఇంటర్నెట్ ఉంటే ఎప్పుడూ తాజా వెర్షన్ (network-first),
 // లేకపోతే చివరిసారి చూసిన పేజీలు కాష్ నుంచి. Firebase / Cloudinary లాంటి బయటి రిక్వెస్ట్‌లు ముట్టుకోదు.
-const CACHE = "ridekart-v1";
+const CACHE = "bandikart-v2";
 const SHELL = ["./", "index.html", "sell.html", "my.html", "vehicle.html", "agreement.html",
   "style.css", "common.js", "config.js", "data.js", "home.js", "sell.js", "my.js", "vehicle.js",
   "poster.js", "agreement.js", "icon-192.png", "icon-512.png", "upi-qr.jpg"];
